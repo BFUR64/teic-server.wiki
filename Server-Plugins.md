@@ -1,59 +1,59 @@
-* BetterStructures - Adds more structures to the vanilla game.
+* **BetterStructures** - Adds more structures to the vanilla game.
 
-* BlockLocker - Locks chests, hoppers, barrels, and etc. to prevent theft.
+* **BlockLocker** - Locks chests, hoppers, barrels, and etc. to prevent theft.
 
-* BlueMap - Represents a 3D map of the world that has been explored.
+* **BlueMap** - Represents a 3D map of the world that has been explored.
 
-* bStats - Stats. Internal.
+* **bStats** - Internal plugin.
 
-* ChatItem - Shows the item you're holding via [i] and much more.
+* **ChatItem** - Shows the item you're holding via [i] and much more.
 
-* Chunky - Chunk pre-generator plugin.
+* **Chunky** - Chunk pre-generator plugin.
 
-* DriveBackupV2 - Backs up the worlds.
+* **DriveBackupV2** - Backs up the worlds.
 
-* EnhancedFishing - Enhances fishing to make it more viable as an endgame food source.
+* **EnhancedFishing** - Enhances fishing to make it more viable as an endgame food source.
 
-* FastAsyncWorldEdit
+* **FastAsyncWorldEdit** - Internal plugin.
 
-* FasterPathways - Makes pathways more functional rather than a decoration block. (1.6x the speed)
+* **FasterPathways** - Makes pathways more functional rather than a decoration block. (1.6x the speed)
 
-* floodgate - Allows the linking of bedrock and java player accounts (in this case, locally in the server).
+* **floodgate** - Allows the linking of bedrock and java player accounts (in this case, locally in the server).
 
-* Geyser-Spigot - Allows bedrock to join.
+* **Geyser-Spigot** - Allows bedrock to join.
 
-* GravesX - Plugin that makes a grave instead of imploding your items everywhere with a 3 hour timer.
+* **GravesX** - Plugin that makes a grave instead of imploding your items everywhere with a 3 hour timer.
 
-* HiddenArmor - Cosmetic effect similar to Terraria's hidden armor feature- without the cosmetic armor slots.
+* **HiddenArmor** - Cosmetic effect similar to Terraria's hidden armor feature- without the cosmetic armor slots.
 
-* HorseEnhancer - Enhances horses and makes them more predictable for breeding the perfect horse.
+* **HorseEnhancer** - Enhances horses and makes them more predictable for breeding the perfect horse.
 
-* HsRails - 4x faster rails.
+* **HsRails** - 4x faster rails.
 
-* LetUrMemoryRest - Internal plugin.
+* **LetUrMemoryRest** - Internal plugin.
 
-* Lootin' - Let's players loot the same chest- in essence, a multiplayer-compatible chest.
+* **Lootin'** - Let's players loot the same chest- in essence, a multiplayer-compatible chest.
 
-* LuckPerms - Internal plugin.
+* **LuckPerms** - Internal plugin.
 
-* NoMending - Disables mending in the world and its uses.
+* **NoMending** - Disables mending in the world and its uses.
 
-* opLogin - Adds password protection to opped accounts.
+* **opLogin** - Adds password protection to opped accounts.
 
-* Orebfuscater - Obfuscates valuable items from the player to prevent xray.
+* **Orebfuscater** - Obfuscates valuable items from the player to prevent xray.
 
-* ProtocolLib - Used by HiddenArmor and SuperVanish.
+* **ProtocolLib** - Used by HiddenArmor and SuperVanish.
 
-* SkinsRestorer - Allows offline player skins and custom skins- works with bedrock players.
+* **SkinsRestorer** - Allows offline player skins and custom skins- works with bedrock players.
 
-* spark - Profiler plugin to check the performance of the server.
+* **spark** - Profiler plugin to check the performance of the server.
 
-* SuperVanish - Makes ops who use it invisible even when they join.
+* **SuperVanish** - Makes ops who use it invisible even when they join.
 
-* UltimateAutoRestart - Automatic scheduled restarts.
+* **UltimateAutoRestart** - Automatic scheduled restarts.
 
-* ViaBackwards - Allows java players from previous versions to join the server.
+* **ViaBackwards** - Allows java players from previous versions to join the server.
 
-* ViaVersion - Allows java players from newer versions to join the server.
+* **ViaVersion** - Allows java players from newer versions to join the server.
 
-* WorldBorder - More advanced worldborder plugin with QoL features for admin use.
+* **WorldBorder** - More advanced worldborder plugin with QoL features for admin use.
