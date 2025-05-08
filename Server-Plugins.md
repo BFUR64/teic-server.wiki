@@ -10,9 +10,13 @@
 
 * **Chunky** - Chunk pre-generator plugin.
 
+* **CreeperRefund** - 100% Blocks are dropped by creeper explosions.
+
 * **DriveBackupV2** - Backs up the worlds.
 
 * **EnhancedFishing** - Enhances fishing to make it more viable as an endgame food source.
+
+* **EnhancedVillagers** - Castrates villagers- they can no longer reproduce. They also can only choose a job once.
 
 * **FastAsyncWorldEdit** - Internal plugin.
 
