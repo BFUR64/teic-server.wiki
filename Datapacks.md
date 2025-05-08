@@ -15,3 +15,5 @@
 * **Structory Towers** - Expansion of structory.
 
 * **Terralith** - Overhauled overworld generation.
+
+* **World Join Message** - Sends a personal message everytime someone joins.
