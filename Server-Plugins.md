@@ -61,3 +61,7 @@
 * **ViaVersion** - Allows java players from newer versions to join the server.
 
 * **WorldBorder** - More advanced worldborder plugin with QoL features for admin use.
+
+* **World Join Message** - Sends a personal message everytime someone joins.
+
+* **Inventory Rollback** - Rolls back ur inventory.
